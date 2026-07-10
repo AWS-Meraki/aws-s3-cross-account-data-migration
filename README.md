@@ -117,6 +117,20 @@ aws-s3-cross-account-data-migration/
 
 ---
 
+## 📚 Documentation
+
+The repository includes comprehensive documentation covering:
+
+- Setup Guide
+- Cross-Account IAM Configuration
+- Migration Workflow
+- Security Best Practices
+- Validation Procedures
+- Troubleshooting Guide
+- Disaster Recovery Runbook
+
+---
+
 ## 👩‍💻 Author
 
 **Priyanka Rajan**

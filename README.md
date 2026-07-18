@@ -131,6 +131,55 @@ The repository includes comprehensive documentation covering:
 
 ---
 
+
+# 📸 Screenshots
+
+## IAM Role
+
+![IAM Role](screenshots/01-IAM-role.png)
+
+---
+
+## Trust Policy
+
+![Trust Policy](screenshots/02-trust-policy.png)
+
+---
+
+## Bucket Policy
+
+![Bucket Policy](screenshots/03-Bucket-policy.png)
+
+---
+
+## AssumeRole using AWS CLI
+
+![Assume Role](screenshots/04-sts-assume-role-.png)
+
+---
+
+## AWS CLI S3 Sync
+
+![S3 Sync](screenshots/05-s3-sync.png)
+
+---
+
+## Upload Validation
+
+![Validation](screenshots/06-Upload-Validation-CLI.png)
+
+---
+
+## Amazon S3 Bucket
+
+![Bucket](screenshots/07-S3-bucket.png)
+
+---
+
+## End-to-End Workflow
+
+![Workflow](screenshots/08-Final-WorkFlow.png)
+
 ## 👩‍💻 Author
 
 **Priyanka Rajan**
